@@ -1,28 +1,28 @@
-# Virtual environment (har laptop pe alag banta hai)
+# Virtual environment
 venv/
 .venv/
 
-# API keys - KABHI GitHub pe push nahi
+# Secrets
 .env
 
-# Trained models (100 MB se badi files, Google Drive pe rakhenge)
+# Trained models (distributed separately)
 models/*
-!models/*.txt
+!models/.gitkeep
 
-# Database file (har laptop ka apna data)
+# Local database
 *.db
 
 # Python cache
 __pycache__/
 *.pyc
 
-# Colab checkpoints / OS files
-.ipynb_checkpoints/
-.DS_Store
-Thumbs.db
-
 # Notebooks
 notebooks/
 
-# Reports 
+# Reports
 reports/
+
+# Notebook checkpoints and OS files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
