@@ -1,21 +1,22 @@
-"""
-config.py - Project ki saari settings ek jagah.
-Koi path ya number badalna ho toh sirf yahan badlo, baaki code mein nahi.
-"""
+"""Application settings."""
 
-# Database file (SQLite) - pehli baar app chalne pe apne aap ban jaayegi
+# SQLite database file (created automatically on first run)
 DB_PATH = "guarddesk.db"
 
-# Company ki FAQ file (Week 11 mein banayenge). Company badalni ho toh sirf ye line badlo.
+# Company FAQ used for retrieval
 FAQ_PATH = "data/faq_shopeasy.txt"
 
-# Attack detector ka threshold: is score se upar ticket BLOCK hoga.
-# Colab Notebook 3 (attack_v2) ke validation set pe chuna gaya.
+# Tickets with an attack probability at or above this value are blocked.
+# Selected on the validation set during training.
 ATTACK_THRESHOLD = 0.5
 
-# Trained models ke path (Colab se download karke models/ folder mein rakhe)
-CATEGORY_MODEL_PATH = "models/category_v1.joblib"
+# Tickets whose top category probability is below this value are marked "Needs review"
+# instead of being categorised automatically.
+CATEGORY_CONFIDENCE_THRESHOLD = 0.3
+
+# Trained models
+CATEGORY_MODEL_PATH = "models/category_v2.joblib"
 ATTACK_MODEL_PATH = "models/attack_v2"
 
-# Sample company ka naam (demo ke liye)
+# Demo company
 COMPANY_NAME = "ShopEasy"
